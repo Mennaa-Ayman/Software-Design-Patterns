@@ -8,11 +8,8 @@
 
 
 ## 1. Singleton Design Pattern
-- **Purpose:** Restrices the instantation of a class to one **SINGLE instance**.  
-- **Intent:**
-    - Ensure single instance of a class
-    - Static method to **control access creation**
-    - **Private Constructor**, the static method of the class will be able to call the constructor but not other objects
+- **Intent:** Restrices the instantation of a class to one **SINGLE instance**. 
+
 - **Motivation:**
     - Single responsibility, Global Access Single Object
     - Lazy Intialization inside static method, so the method returns that instance on all subsequent calls
@@ -21,10 +18,7 @@
 - **Use Cases:** Logging Systems, Database Connections.
 
 ## 2. Factory Method Design Pattern
-- **Purpose:** Provides an interface for creating objects in a superclass, allowing subclasses to alter the type of objects that will be created.
-- **Intent:**
-    - To seperate creation object to subclasses
-    - Isolate repeated logic of creation object into factory methid
+- **Intent:** Seperate creation object to subclasses and isolate repeated logic of creation object into factory method.
 
 - **Motivation:**
     - Decouple Logic from multivariation of creation
@@ -34,6 +28,24 @@
 ![](../assets/Factory_Method.png)  
 
 - **Use Cases:** Games Development - Creating different characters types.
+
 ## 3. Abstract Factory Design Pattern
+- **Intent:** Encapsulate a group of factories with a common theme in a single factory.
+
+- **Motivation:**
+    - Decouple client code from concrete products
+    - Apply **SRP** (Single Responsibility Principle) & **OCP** (Open-closed princple)
+- **Structure:**  
+![](../assets/Abstract_Factory_Method.png)
+- **Use Cases:** GUI toolkits - support multiple OS themes
+
 ## 4. Builder Design Pattern
+- **Intent:**
+- **Motivation:**
+- **Structure:**  
+- **Use Cases:**
 ## 5. Prototype Design Pattern
+- **Intent:**
+- **Motivation:**
+- **Structure:**  
+- **Use Cases:**
