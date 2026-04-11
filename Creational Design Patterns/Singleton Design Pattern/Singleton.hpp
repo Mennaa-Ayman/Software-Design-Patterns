@@ -1,3 +1,6 @@
+#ifndef SINGLETON_HPP
+#define SINGLETON_HPP
+
 #include <iostream>
 #include <mutex>
 
@@ -11,4 +14,6 @@ public:
     static Singleton* getInstance();
 
 };
+
+#endif //SINGLETON_HPP
 
