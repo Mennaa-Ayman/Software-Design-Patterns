@@ -1,7 +1,5 @@
 # Creational Design Patterns
 
-Creational Design Patterns 
-
 [1. Singleton Pattern](#1-singleton-design-pattern)  
 [2. Factory Method Pattern](#2-factory-method-design-pattern)  
 [3. Abstract Factory Pattern](#3-abstract-factory-design-pattern)  

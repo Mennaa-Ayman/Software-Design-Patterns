@@ -1,19 +1,16 @@
 # Software Design Patterns
 
-Collection for implementation of **Creational**,**Structural** and **Behavioral** Design Patterns in C++. Each design pattern is demonstrated on **practical use cases**. 
+Collection for implementation of **Creational**, **Structural** and **Behavioral** Design Patterns in C++. Each design pattern is demonstrated on **practical use cases**. 
 
 ## Overview
-Design patterns are typical solutions to commonly occuring problems in software design. They are like pre-made blueprints that you can customize to solve a recurring design problem in your code.
+Design patterns are typical solutions to commonly occuring problems in software design. They are like pre-made blueprints that you can customize to solve a recurring design problem in your code.  
 
-## Design Pattern Components
-A design pattern typically consists of several well-defined. Each section captures a different aspect of the pattern.
+A design pattern typically consists of several **well-defined sections**. Each section captures a different aspect of the pattern.
 
 **1. Intent**
 Concise statement that summarizes both the problem the pattern addresses and its core solution
-
 **2. Motivation**
 Explains the underlying problem and how the pattern offers a solution, detailing the circumstances in which the pattern is useful.
-
 **3. Structure**
 Shows the relationships and interactions between classes and objects within the pattern
 
